@@ -115,14 +115,14 @@ log(Level, Topic, Message, Params) :-
     catch(
         do_log(Level, Topic, Message, Params),
         Exception,
-        (format('Error doing log(~w,~w,~w,~p): ~p~n', [Level, Topic, Message, Params, Exception], true))
+        format('Error doing log(~w,~w,~w,~p): ~p~n', [Level, Topic, Message, Params, Exception])
     ).
 
 log(Level, Topic, Message) :-
     catch(
         do_log(Level, Topic, Message),
         Exception,
-        (format('Error doing log(~w,~w,~w): ~p~n', [Level, Topic, Message, Exception], true))
+        format('Error doing log(~w,~w,~w): ~p~n', [Level, Topic, Message, Exception])
     ).
 
 do_log(Level, Topic, Message, Params) :-
