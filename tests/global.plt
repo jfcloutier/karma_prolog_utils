@@ -6,7 +6,7 @@ run_tests(global).
 
 :- begin_tests(global).
 
-:- use_module(code(global)).
+:- use_module(utils(global)).
 
 test(global_get_set) :-
     set_global(test, a/b, 1),

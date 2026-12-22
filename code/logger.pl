@@ -5,7 +5,6 @@ A flexible logging utility.
 */
 
 /*
-[load].
 [code(logger)].
 
 reset_logging,

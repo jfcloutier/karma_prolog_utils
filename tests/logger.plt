@@ -7,7 +7,7 @@ run_tests.
 
 :- begin_tests(logger).
 
-:- use_module(code(logger)).
+:- use_module(utils(logger)).
 
 test(logger_defaults) :-
 	reset_logging, 
